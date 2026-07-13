@@ -132,9 +132,10 @@ panic         = "abort"
 
 [profile.dist-release]
 inherits      = "release"
-lto           = "fat"
+lto           = "thin"
 codegen-units = 1
-debug         = false
+debug         = true
+strip         = false
 
 [profile.bench]
 inherits      = "release"
